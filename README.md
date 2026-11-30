@@ -12,8 +12,8 @@ Aplicación web desarrollada en **Java 17**, utilizando el patrón de arquitectu
 <img src="https://img.shields.io/badge/Java%2017-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java 17">
 </a>
 
-<a href="https://netbeans.apache.org/">
-<img src="https://img.shields.io/badge/Apache%20NetBeans-1B6AC6?style=for-the-badge&logo=apache-netbeans-ide&logoColor=white" alt="Apache NetBeans">
+<a href="https://www.jetbrains.com/idea/">
+<img src="https://img.shields.io/badge/IntelliJ%20IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white" alt="IntelliJ IDEA">
 </a>
 
 <a href="https://www.postgresql.org/">
@@ -70,15 +70,15 @@ El propósito principal de SEDADA es desarrollar una solución tecnológica que 
 
 El proyecto está orientado a aplicar conocimientos relacionados con:
 
-* Desarrollo de software.
-* Programación orientada a objetos.
-* Desarrollo de aplicaciones web.
-* Arquitectura MVC.
-* Bases de datos relacionales.
-* Conectividad mediante JDBC.
-* Gestión de información.
-* Control de acceso.
-* Desarrollo y ejecución de aplicaciones Java.
+- Desarrollo de software.
+- Programación orientada a objetos.
+- Desarrollo de aplicaciones web.
+- Arquitectura MVC.
+- Bases de datos relacionales.
+- Conectividad mediante JDBC.
+- Gestión de información.
+- Control de acceso.
+- Desarrollo y ejecución de aplicaciones Java.
 
 ---
 
@@ -104,13 +104,13 @@ El proyecto aplica conceptos de programación orientada a objetos y separación 
 
 <div align="center">
 
-<a href="https://netbeans.apache.org/">
-<img src="https://img.shields.io/badge/Apache%20NetBeans-1B6AC6?style=for-the-badge&logo=apache-netbeans-ide&logoColor=white" alt="Apache NetBeans">
+<a href="https://www.jetbrains.com/idea/">
+<img src="https://img.shields.io/badge/IntelliJ%20IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white" alt="IntelliJ IDEA">
 </a>
 
 </div>
 
-**Apache NetBeans** es el entorno de desarrollo utilizado para la creación, organización, compilación y ejecución del proyecto.
+**IntelliJ IDEA** es el entorno de desarrollo utilizado para la creación, organización, compilación y ejecución del proyecto.
 
 ---
 
@@ -164,171 +164,3 @@ SEDADA utiliza el patrón **Modelo–Vista–Controlador (MVC)** como arquitectu
                        |
                        v
                  BASE DE DATOS
-```
-
-La arquitectura permite mantener una organización estructurada del código y separar las responsabilidades de los diferentes componentes del sistema.
-
----
-
-## Bases de datos
-
-<div align="center">
-
-<a href="https://www.postgresql.org/">
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
-</a>
-
-<a href="https://supabase.com/">
-<img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase">
-</a>
-
-<a href="https://www.mysql.com/">
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
-</a>
-
-</div>
-
-SEDADA utiliza sistemas de gestión de bases de datos relacionales para el almacenamiento y administración de información.
-
-### PostgreSQL
-
-**PostgreSQL** constituye la tecnología principal de base de datos utilizada en el proyecto.
-
-### Supabase
-
-**Supabase** se contempla como plataforma relacionada con la infraestructura y gestión de PostgreSQL.
-
-### MySQL
-
-**MySQL** forma parte del entorno tecnológico utilizado durante el desarrollo y las pruebas.
-
-### JDBC
-
-**JDBC (Java Database Connectivity)** permite establecer la comunicación entre la aplicación Java y las bases de datos.
-
----
-
-## Servidor de aplicaciones
-
-<div align="center">
-
-<a href="https://glassfish.org/">
-<img src="https://img.shields.io/badge/GlassFish-2C2255?style=for-the-badge&logo=glassfish&logoColor=white" alt="GlassFish">
-</a>
-
-</div>
-
-**GlassFish** se utiliza como servidor de aplicaciones para ejecutar el proyecto web desarrollado en Java.
-
----
-
-## Herramientas
-
-<div align="center">
-
-<a href="https://git-scm.com/">
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
-</a>
-
-<a href="https://github.com/">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-</a>
-
-<a href="https://www.google.com/chrome/">
-<img src="https://img.shields.io/badge/Google%20Chrome-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Google Chrome">
-</a>
-
-</div>
-
-| Herramienta         | Utilización                             |
-| ------------------- | --------------------------------------- |
-| **Git**             | Control de versiones                    |
-| **GitHub**          | Gestión y alojamiento del código fuente |
-| **Google Chrome**   | Pruebas y validación de la aplicación   |
-| **Apache NetBeans** | Desarrollo del proyecto                 |
-| **GlassFish**       | Ejecución de la aplicación web          |
-
----
-
-## Áreas principales
-
-SEDADA está orientado a la gestión de diferentes áreas relacionadas con un restaurante:
-
-* Usuarios.
-* Productos.
-* Mesas.
-* Pedidos.
-* Facturación.
-* Roles y permisos.
-* Administración de información.
-
-La implementación y evolución de estas áreas continúa durante el desarrollo del proyecto.
-
----
-
-## Características técnicas
-
-* Java 17.
-* Programación orientada a objetos.
-* Arquitectura MVC.
-* JSP.
-* HTML5.
-* CSS3.
-* JDBC.
-* PostgreSQL.
-* Supabase.
-* MySQL.
-* GlassFish.
-* Apache NetBeans.
-* Git y GitHub.
-* jBCrypt para el manejo de contraseñas.
-
----
-
-## Seguridad
-
-El proyecto contempla prácticas orientadas a mejorar la seguridad de la aplicación, entre ellas:
-
-* Hashing de contraseñas mediante jBCrypt.
-* Gestión de acceso basada en roles.
-* Protección de información de conexión.
-* Validación de datos.
-* Separación de responsabilidades mediante MVC.
-
-Las características de seguridad continúan en proceso de implementación y mejora.
-
----
-
-## Estado del proyecto
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/STATUS-EN%20DESARROLLO-orange?style=for-the-badge" alt="En desarrollo">
-
-</div>
-
-SEDADA se encuentra actualmente en desarrollo.
-
-El proyecto continúa evolucionando mediante la implementación de nuevas funcionalidades, mejoras de arquitectura, optimización de la interfaz y fortalecimiento de la seguridad.
-
----
-
-<div align="center">
-
-# SEDADA
-
-### Sistema de Gestión Integral para Restaurantes
-
-<br>
-
-<img src="https://img.shields.io/badge/Java-17-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java">
-
-<img src="https://img.shields.io/badge/MVC-Architecture-6DB33F?style=flat-square" alt="MVC">
-
-<img src="https://img.shields.io/badge/PostgreSQL-Database-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
-
-<img src="https://img.shields.io/badge/Supabase-Platform-3ECF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase">
-
-<img src="https://img.shields.io/badge/GlassFish-Server-2C2255?style=flat-square&logo=glassfish&logoColor=white" alt="GlassFish">
-
-</div>
