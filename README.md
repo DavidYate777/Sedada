@@ -32,8 +32,8 @@ Aplicación web desarrollada en **Java 17**, utilizando el patrón de arquitectu
 <img src="https://img.shields.io/badge/GlassFish-2C2255?style=for-the-badge&logo=glassfish&logoColor=white" alt="GlassFish">
 </a>
 
-<a href="https://jakarta.ee/">
-<img src="https://img.shields.io/badge/JSP-6DB33F?style=for-the-badge" alt="JSP">
+<a href="https://developer.mozilla.org/es/docs/Web/HTML">
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
 </a>
 
 <a href="https://git-scm.com/">
@@ -118,10 +118,6 @@ El proyecto aplica conceptos de programación orientada a objetos y separación 
 
 <div align="center">
 
-<a href="https://jakarta.ee/">
-<img src="https://img.shields.io/badge/JSP-6DB33F?style=for-the-badge" alt="JSP">
-</a>
-
 <a href="https://developer.mozilla.org/es/docs/Web/HTML">
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
 </a>
@@ -132,13 +128,12 @@ El proyecto aplica conceptos de programación orientada a objetos y separación 
 
 </div>
 
-Las tecnologías web utilizadas permiten construir y presentar la interfaz de usuario de la aplicación.
+Las tecnologías web utilizadas permiten construir y presentar la interfaz de usuario de la aplicación mediante vistas desarrolladas directamente en archivos **HTML** (reemplazando el uso anterior de JSP).
 
-| Tecnología | Uso                                |
-| ---------- | ---------------------------------- |
-| **JSP**    | Generación de vistas dinámicas     |
-| **HTML5**  | Estructura de las páginas          |
-| **CSS3**   | Diseño y estilos de las interfaces |
+| Tecnología | Uso                                            |
+| ---------- | ---------------------------------------------- |
+| **HTML5**  | Estructura y vistas de las páginas del sistema |
+| **CSS3**   | Diseño y estilos de las interfaces             |
 
 ---
 
